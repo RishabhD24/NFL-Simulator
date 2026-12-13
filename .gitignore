@@ -1,0 +1,5 @@
+# downloaded data and build output (rebuilt by the scripts)
+raw/
+dist/
+*.tmp
+__pycache__/
